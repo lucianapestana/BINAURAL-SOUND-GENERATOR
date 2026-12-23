@@ -1,0 +1,11 @@
+# Resultados de áudio gerados
+/sons/
+/*.wav
+/*.mp3
+
+# Ambiente local e arquivos temporários
+/venv/
+/.venv/
+__pycache__/
+*.py[cod]
+*.tmp
